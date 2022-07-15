@@ -27,17 +27,28 @@ Rotate(float radiant)
 Rotates this vector according to radiant angle (Counter clock wise)
 
 /*OPERATORS*/
+
 Vector2D + Vector2D
+
 Vector2D - Vector2D
+
 - Vector2D
+
 Vector2D += Vector2D
+
 Vector2D -= Vector2D
+
 Vector2D * float
+
 Vector2D / float
+
 Vector2D > Vector2D
+
 Vector2D < Vector2D
 
+
 /*GETTERS*/
+
 X()
 returns x
 
