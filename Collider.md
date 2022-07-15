@@ -1,0 +1,1 @@
+Collider is the base class for the colliders of the bodies, depending on if they're circles or rectangle
